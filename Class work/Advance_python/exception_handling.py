@@ -62,7 +62,18 @@ except:
 # except:
 #     print("Error: Denominator cannot be 0.")
 
-# Output: Error: Denominator cannot be 0.     
+# Output: Error: Denominator cannot be 0.   
+
+# a=10
+# b=20
+
+# try:
+#     result = a/b
+#     print("Result of divisions:",result)
+# except ZeroDivisionError:
+#     print("Error: Division by zero is not allowed")
+
+# print("Programm continue after exception handling")
 
 #===========================================================
 
@@ -101,15 +112,35 @@ In Python, the finally block is always executed no matter
 whether there is an exception or not.
 
 """
-try:
-    numerator = 10
-    denominator = 5
+# try:
+#     numerator = 10
+#     denominator = 5
 
-    result = numerator/denominator
+#     result = numerator/denominator
 
-    print(result)
-except:
-    print("Error: Denominator cannot be 0.")
+#     print(result)
+# except:
+#     print("Error: Denominator cannot be 0.")
     
-finally:
-    print("This is finally block.")
+# finally:
+#     print("This is finally block.")
+
+# try:
+#     number = int(input("Enter a number : "))
+# except ValueError:
+#     print("Invalid value , Please enter a valid NUMBER only")
+# else:
+#     print("You entered : ",number)
+#     print("you added the correct value so your programm executes successfully :)")
+# finally:
+#     print("Thank you for using our application :) ")
+
+# Python with raise keyword
+
+try:
+    age=int(input("Enter your valid age : "))
+    if age < 18:
+        raise ValueError("Your age must be 18 or above !!")
+    print("Registration successfull")
+except ValueError as error:
+    print("Error :" , error)
