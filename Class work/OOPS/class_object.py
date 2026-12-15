@@ -40,3 +40,22 @@ parrot1 = Parrot()      # create parrot1 object
 parrot1.name = "Blu"
 
 print(f"{parrot1.name} is {parrot1.age} years old")  # access attributes
+
+class student:
+    name=None
+    rollno=0
+    grade=None
+
+obj=student() 
+print("Name:",obj.name)
+print("Roll No:",obj.rollno)
+print("Grade:",obj.grade)
+
+obj2=student()
+obj2.name ="Alice"
+obj2.rollno ="1101"
+obj2.grade ="A"
+
+print("Name:",obj2.name)
+print("Roll No:",obj2.rollno)
+print("Grade:",obj2.grade)

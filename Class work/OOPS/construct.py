@@ -63,3 +63,21 @@ p1.greet()
 
 # print(p1.name)
 # print(p1.age)
+
+class student:
+  def __init__(self,name,rollno,grade):
+    self.name=name
+    self.rollno=rollno
+    self.grade=grade
+    print("This is constructor of the class student")
+
+  def display(self):
+    print("Name:",self.name)
+    print("Roll No:",self.rollno)
+    print("Grade:",self.grade)
+
+obj=student("Alice","1140","A")
+obj2=student("Rachel","1141","B")
+
+obj.display()
+obj2.display()
