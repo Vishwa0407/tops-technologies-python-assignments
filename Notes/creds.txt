@@ -1,0 +1,5 @@
+superuser for django admin creds
+
+username:hp
+email : vishwabarot1905@gmail.com
+pw:190524

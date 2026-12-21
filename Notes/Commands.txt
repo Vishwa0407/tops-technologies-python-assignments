@@ -1,0 +1,10 @@
+Commands to create the Django app 
+
+1. Create the virtual environment 
+- python -m venv venv 
+
+2.Install the django 
+- pip install django
+
+Task 
+Create a new project add the app in that project and create the urls like home about service etc 
